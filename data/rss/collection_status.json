@@ -1,8 +1,8 @@
 {
-  "collected_at": "2026-11-23T19:59:13+00:00",
+  "collected_at": "2026-11-30T21:01:13+00:00",
   "max_age_days": 30,
   "eligible_count": 24,
-  "stored_count": 304,
+  "stored_count": 328,
   "added_count": 24,
   "sources": [
     {
