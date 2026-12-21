@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-15T04:45:52+00:00",
+  "collected_at": "2026-12-21T17:44:33+00:00",
   "max_age_days": 30,
   "eligible_count": 24,
-  "stored_count": 376,
-  "added_count": 24,
+  "stored_count": 377,
+  "added_count": 1,
   "sources": [
     {
       "category": "Chine",
