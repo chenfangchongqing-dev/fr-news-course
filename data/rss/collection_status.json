@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-21T17:44:33+00:00",
+  "collected_at": "2026-12-28T18:48:12+00:00",
   "max_age_days": 30,
   "eligible_count": 24,
-  "stored_count": 377,
-  "added_count": 1,
+  "stored_count": 401,
+  "added_count": 24,
   "sources": [
     {
       "category": "Chine",
@@ -58,12 +58,7 @@
     {
       "category": "Science",
       "url": "https://french.news.cn/rss/science.xml",
-      "received": 100,
-      "eligible": 0,
-      "historical": 100,
-      "unknown_date": 0,
-      "future_date": 0,
-      "invalid_url": 0
+      "error": "ChunkedEncodingError"
     },
     {
       "category": "Economie",
